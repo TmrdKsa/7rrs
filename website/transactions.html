@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعاملات الواردة</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="tables.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>المعاملات الواردة</h1>
+            </div>
+            <div class="user-info">
+                <a href="admin.html" style="color: white; text-decoration: none;">← العودة</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" placeholder="بحث في المعاملات..." id="searchInput">
+                    <button onclick="searchTransactions()">🔍</button>
+                </div>
+                <button class="btn-new" onclick="showNewTransaction()">+ معاملة جديدة</button>
+            </div>
+
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>رقم المعاملة</th>
+                            <th>التاريخ</th>
+                            <th>الموضوع</th>
+                            <th>المرسل</th>
+                            <th>الحالة</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024-001</td>
+                            <td>2024-01-15</td>
+                            <td>طلب إجازة سنوية</td>
+                            <td>أحمد محمد</td>
+                            <td><span class="status pending">قيد المراجعة</span></td>
+                            <td>
+                                <button class="btn-action view" onclick="viewTransaction(1)">عرض</button>
+                                <button class="btn-action approve" onclick="approveTransaction(1)">موافقة</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2024-002</td>
+                            <td>2024-01-14</td>
+                            <td>طلب شهادة راتب</td>
+                            <td>فاطمة علي</td>
+                            <td><span class="status approved">مكتملة</span></td>
+                            <td>
+                                <button class="btn-action view" onclick="viewTransaction(2)">عرض</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2024-003</td>
+                            <td>2024-01-13</td>
+                            <td>طلب تعديل بيانات</td>
+                            <td>خالد سعيد</td>
+                            <td><span class="status pending">قيد المراجعة</span></td>
+                            <td>
+                                <button class="btn-action view" onclick="viewTransaction(3)">عرض</button>
+                                <button class="btn-action approve" onclick="approveTransaction(3)">موافقة</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2024-004</td>
+                            <td>2024-01-12</td>
+                            <td>طلب نقل داخلي</td>
+                            <td>سارة أحمد</td>
+                            <td><span class="status rejected">مرفوضة</span></td>
+                            <td>
+                                <button class="btn-action view" onclick="viewTransaction(4)">عرض</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2024-005</td>
+                            <td>2024-01-11</td>
+                            <td>طلب بدل سكن</td>
+                            <td>محمد عبدالله</td>
+                            <td><span class="status approved">مكتملة</span></td>
+                            <td>
+                                <button class="btn-action view" onclick="viewTransaction(5)">عرض</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn">السابق</button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">التالي</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>الإدارة العامة لتقنية وأمن المعلومات</p>
+        </footer>
+    </div>
+
+    <script src="transactions.js"></script>
+</body>
+</html>

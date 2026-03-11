@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة وزارة الحرس الوطني</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>وزارة الحرس الوطني</h1>
+            </div>
+        </header>
+
+        <main>
+            <div class="content-box">
+                <h2>تعهد استخدام الخدمات الإلكترونية</h2>
+                
+                <div class="agreement-text">
+                    <p>اتعهد بإستخدام الخدمات الالكترونية والأنظمة الخاصة بوزارة الحرس الوطني بما يحقق مصلحة العمل وبحسب موافقة الجهات المختصة في الإدارة او الوحدة التابع لها بتمكيني من العمل عن بعد.</p>
+                    
+                    <p>والتأكيد بما نص عليه نظام عقوبات نشر الوثائق والمعلومات السرية وإفشائها المصادق عليه بالمرسوم الملكي رقم (م/35) وتاريخ (08/05/1438هـ) والتي نصت فيه المادة الخامسة:</p>
+                    
+                    <p class="warning">(يعاقب بالسجن مدة لاتزيد على عشرين سنه أو بغرامة لاتزيد على مليون ريال أو بهما معاً)</p>
+                    
+                    <p>اتعهد بالمحافظة على سرية المعلومات التي استلمتها أو اطلعت عليها أو سوف اطلع عليها من خلال هذه البوابة، على أن يقتصر استعمال هذه الانظمة لإنجاز الأعمال المكلف بها وتحت مسؤوليتي.</p>
+                    
+                    <p>واتعهد والتزم بعدم إفشاء أي من المعلومات السرية التي اطلعت عليها من الوزارة بأي طريقة كانت سواء لأشخاص أو جهات أو منظمة أو جمعية أو غيرها لأي سبب كان.</p>
+                </div>
+
+                <div class="buttons">
+                    <button class="btn btn-accept" onclick="handleAccept()">موافق</button>
+                    <button class="btn btn-reject" onclick="handleReject()">غير موافق</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>الإدارة العامة لتقنية وأمن المعلومات</p>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3 id="modal-title"></h3>
+            <p id="modal-message"></p>
+            <button class="btn" onclick="closeModal()">إغلاق</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

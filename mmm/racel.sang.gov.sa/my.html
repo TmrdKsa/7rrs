@@ -1,0 +1,115 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+
+<!-- Mirrored from racel.sang.gov.sa/my.policy by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 10 Mar 2026 19:34:41 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<link rel="stylesheet" type="text/css" HREF="public/include/css/apm.css">
+<script language="JavaScript" src="public/include/js/session_checkf500.js?v=13"></script>
+<script language="JavaScript"  src="public/include/js/web_host.js"></script>
+<script language="javascript"><!--//
+
+if(self != top) { top.location = self.location; }
+window.onerror=function(){ return function(){ return; } }
+
+/////////////////////////////////////////////////////////////////////////
+// function to return the customized screen when session expiration
+// is detected on the client-side
+/////////////////////////////////////////////////////////////////////////
+function SessionExpired_CustomizedScreenGet()
+{
+  return '<br><h3>Session Expired/Timeout</h3><br>Due to user inactivity, your session expired. Click the following link to start a new session.<br><br><table id="IHoptions"><tr><td><a href="[SESSION_RESTART_URL]" class="option"><img src="/public/images/sq-positive.gif" ></a><a href="[SESSION_RESTART_URL]">Start a new session</a></td></tr></table>';
+}
+function sessionTimedOut()
+{
+    try{
+        if ( externalWebHost.hasWebLogonClearSession() ){
+           externalWebHost.webLogonClearSession();
+        }
+    }catch(e){};
+
+    window.sessionTimeout.showSplashLayer("MessageDIV", SessionExpired_CustomizedScreenGet());
+}
+
+function OnLoad()
+{
+    try{
+        if ( externalWebHost.hasWebLogonNotifyUser() ){
+            externalWebHost.WebLogonNotifyUser();
+        }
+    }catch(e){};
+
+    window.sessionTimeout = new APMSessionTimeout(sessionTimedOut);
+}
+
+function SubmitResult(choice)
+{
+    var f = document.getElementById("hidden_form");
+    f.my_result.value = choice;
+    f.submit();
+}
+
+--></script>
+<body onload="OnLoad()">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" id="viewport" content="initial-scale=1.0" />
+<meta name="robots" context="noindex,nofollow">
+<script language="javascript">
+//orientation toolbox
+function setViewport(){
+    document.getElementById("viewport").setAttribute('content', Math.abs(window.orientation) == 90 ? 'width=device-height, initial-scale=1' : 'width=device-width, initial-scale=1.0' );
+}
+setViewport();
+window.onorientationchange = function() {
+    setViewport();
+}
+</script>
+<table id="page_header">
+  <tr >
+    <td id="header_leftcell"><img src='public/images/customization/Common/Racel_domain_separated_v2_general_ui/logo_image_en.png'/></td>
+    <td id="header_rightcell"></td>
+  </tr>
+  <tr>
+     <td></td>
+     <td id="maxTimeoutTd"><span id="maxTimeoutTag" title=""></span></td>
+  </tr>
+</table>
+<noscript>
+<div id="noscript_warning_red">JavaScript is not enabled. Please enable JavaScript in your browser or contact your system administrator for assistance.</div>
+<div id="noscript_warning_newsession">To open a new session, please  <A href="index.html">click here.</A></div>
+</noscript>
+
+<table id="main_table" class="decision_box">
+<tr>
+        <td id="main_table_info_cell">
+        <table id="interaction_table">
+            <tr>
+                <td id="interaction_table_header">اتعهد بإستخدام  الخدمات الالكترونية والأنظمة الخاصة بوزارة الحرس الوطني بما يحقق مصلحة العمل وبحسب موافقة الجهات المختصة في الإدارة او الوحدة التابع لها بتمكيني من العمل عن بعد..
+والتأكيد بما نص عليه نظام عقوبات نشر الوثائق والمعلومات السرية وإفشائها المصادق عليه بالمرسوم الملكي رقم (م/35) وتاريخ (08/05/1438هـ) والتي نصت فيه المادة الخامسة (يعاقب بالسجن مدة لاتزيد على عشرين سنه أو بغرامة لاتزيد على مليون ريال أو بهما معاً)
+اتعهد بالمحافظة على سرية المعلومات التي استلمتها أو اطلعت عليها أو سوف اطلع عليها من خلال هذه البوابة ، على أن يقتصر استعمال هذه الانظمة لإنجاز الأعمال المكلف بها وتحت مسؤوليتي.
+واتعهد والتزم بعدم إفشاء أي من المعلومات السرية التي اطلعت عليها من الوزارة بأي طريقة كانت سواء لأشخاص أو جهات أو منظمة أو جمعية أو غيرها لأي سبب كان. </td>
+            </tr>
+            <tr>
+                <td class="interaction_table_option_cell"><a href="#" onclick="javascript:SubmitResult(1); return 0;"><img src="public/images/my/tr.gif" border="0"></a> <a href="#" onclick="javascript:SubmitResult(1); return 0;">موافق</a>
+            </tr>
+            <tr>
+                <td class="interaction_table_option_cell"><a href="#" onclick="javascript:SubmitResult(0); return 1;"><img src="public/images/my/tr.gif" border="0"></a> <a href="#" onclick="javascript:SubmitResult(0); return 1;">غير موافق</a></td>
+            </tr>
+            <tr>
+                <td class="interaction_table_footer"></td>
+            </tr>
+        </table>
+        <form method="post" id="hidden_form" name="hidden_form" action="#">
+        <input type='hidden' id="my_result" value='0' name='choice'>
+        </form>
+    </td>
+    <td id="main_table_image_cell"><img src="public/images/my/tr.gif"></td></tr>
+</table>
+
+<div id="page_footer"><div>الإدارة العامة لتقنية وأمن المعلومات</div></div>
+<div id="MessageDIV" class="inspectionHostDIVSmall"></div>
+
+</body>
+
+<!-- Mirrored from racel.sang.gov.sa/my.policy by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 10 Mar 2026 19:34:44 GMT -->
+</html>

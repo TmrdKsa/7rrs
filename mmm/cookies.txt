@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+sang.gov.sa	TRUE	/	FALSE	1999999999	LastMRH_Session	80daa1f3
+sang.gov.sa	TRUE	/	FALSE	1999999999	MRHSession	7128df25ee97dafd606a5f4980daa1f3
+racel.sang.gov.sa	TRUE	/	FALSE	1999999999	MRHSHint	deleted
+
